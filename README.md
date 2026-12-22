@@ -1,6 +1,6 @@
-# CMM2 App Launcher
+# MMBasic App Launcher
 
-A graphical application launcher for the Colour Maximite 2 (CMM2), written entirely in MMBasic.
+A graphical application launcher for the Colour Maximite 2 (CMM2), Pico Computer 3 and PicoMite HDMI/USB written entirely in MMBasic.
 
 MMBasic 8.00 brings a growing collection of loadable applications to the CMM2, including classic computer emulators, games, programming environments and utilities. Instead of entering the application path and changing directories manually, select an app from a menu, read its basic instructions and press Enter to launch it.
 
