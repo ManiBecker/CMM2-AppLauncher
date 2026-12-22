@@ -4,7 +4,7 @@ A graphical application launcher for the Colour Maximite 2 (CMM2), Pico Computer
 
 MMBasic 8.00 brings a growing collection of loadable applications to the CMM2, including classic computer emulators, games, programming environments and utilities. Instead of entering the application path and changing directories manually, select an app from a menu, read its basic instructions and press Enter to launch it.
 
-![CMM2 App Launcher v0.20 running on a Generation 2 Version 2 CMM2](screenshots/launcher.webp)
+![CMM2 App Launcher v0.20 running on a Generation 2 Version 2 CMM2](screenshots/launcher_v0.33.jpg)
 
 ## Features
 
